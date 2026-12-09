@@ -1,20 +1,20 @@
 {
-  "name": "alembic_pg_enum_generator",
-  "package": "alembic-pg-enum-generator",
-  "version": "1.0.0",
-  "title": "مكتبة alembic_pg_enum_generator — مكتبة alembic_pg_enum_generator للغة APL للغة APL",
-  "description": "مكتبة alembic_pg_enum_generator للغة APL. كلمات عربية للغة APL تلف حزمة alembic_pg_enum_generator.",
-  "entry": "alembic_pg_enum_generator_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "alembic-pg-enum-generator"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "alembic_pg_enum_generator"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-alembic_pg_enum_generator"
+ "name": "alembic_pg_enum_generator",
+ "package": "alembic-pg-enum-generator",
+ "version": "1.0.0",
+ "title": "مكتبة alembic_pg_enum_generator للغة APL",
+ "description": "مكتبة alembic_pg_enum_generator للغة APL. كلمات عربية للغة APL تلف حزمة alembic_pg_enum_generator.",
+ "entry": "alembic_pg_enum_generator_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "alembic-pg-enum-generator"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "alembic_pg_enum_generator"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-alembic_pg_enum_generator"
 }
